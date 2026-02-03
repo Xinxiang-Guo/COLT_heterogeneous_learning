@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Supplementary Animation</title>
+  <style>
+    body { font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif; margin: 32px; line-height: 1.5; color: #111; }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { font-size: 20px; margin: 0 0 12px; }
+    p { margin: 10px 0; color: #333; }
+    .fig { margin-top: 16px; }
+    img { width: 100%; height: auto; border: 1px solid #ddd; border-radius: 10px; background: #fff; }
+    .caption { font-size: 13px; color: #555; margin-top: 8px; }
+    .note { font-size: 13px; color: #555; margin-top: 16px; padding: 10px 12px; background: #f7f7f7; border-radius: 10px; }
+    code { background: #f0f0f0; padding: 0 4px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Supplementary Animation: Evolution Trajectories under Graph Constraints</h1>
+    <p>
+      This page provides an animated visualization of the evolutionary trajectories for the
+      generalized Rock–Paper–Scissors game under four graph constraints (star, complete, cycle, line),
+      with \(\beta=0.5\).
+    </p>
+
+    <div class="fig">
+      <!-- GIF 默认会循环播放（只要它本身是循环的 GIF） -->
+      <img src="traj.gif" alt="Evolution trajectories animation (GIF)" />
+      <div class="caption">
+        Figure: The same initial points are used across panels; colors indicate trajectories.
+        Red dots mark endpoints; small colored dots mark starting points.
+      </div>
+    </div>
+
+    <div class="note">
+      Tip: If the animation appears slow to load, please wait a moment or refresh the page.
+      (We also provide an MP4 version upon request.)
+    </div>
+  </div>
+</body>
+</html>
